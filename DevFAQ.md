@@ -7,6 +7,7 @@
 * [How to test on various platforms?](#how-to-test-on-various-platforms)
 * [How to do release testing?](https://github.com/vtoubiana/TrackMeNot/wiki/Testing-New-Release-Candidates)
 
+<br>
 
 #### How to view debugging messages?
 
@@ -23,9 +24,6 @@
 6. If you are using Firefox, go to ```about:debugging#addons``` and click ```enable add-on debugging```. Then under ```TrackMeNot``` on the same page click ```Debug``` which should open a new window with the debugging log.
 
 <br>
-
-
-&nbsp;
 
 #### How to test on various platforms?
 
