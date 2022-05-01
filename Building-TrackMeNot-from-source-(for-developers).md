@@ -24,7 +24,7 @@ $ cd TrackMeNot
 
 1. Make sure to have the [web-ext](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Getting_started_with_web-ext) tool installed.
 
-2. In terminal:` $ web-ext run build`
+2. In terminal:` $ web-ext run` for running directly, or ` $ web-ext build` for generating the .zip build.
 
 
 <br>
